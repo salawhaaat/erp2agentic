@@ -41,3 +41,5 @@ Sweetgreen's D3 recovery decision is the one step on the order-to-cash map where
 Each day we compare every pick with the shift lead's override and the outcome, split by case difficulty, to catch a quiet drift toward "always cheapest" or "always cancel." The agent escalates on a diet flag, missing field, close call or embedded instruction. Two signals stop it: a circuit breaker after three overrides in a row for sudden failure, and a rolling override rate on hard cases for slow drift. The shift lead can pull it per case and the ops manager per store.
 
 The value lands mainly on Customers, with a secondary effect on Cash Management through fewer goodwill refunds. Savings are modelled exposure ($44 across six of thirty synthetic orders), not a promise.
+
+Team version: the Drive copy with the Decided block (Make, fast and slow breakers) is [[Week8-Breakout-SPAR-Sketch-Sweetgreen]].

@@ -7,13 +7,35 @@ tags: [log]
 
 OKF-style: date-grouped, newest date first. Backfilled from git history and session context on 2026-09-25 when this log was introduced and later reformatted to match [Open Knowledge Format v0.2](https://github.com/GoogleCloudPlatform/knowledge-catalog/blob/main/okf/SPEC.md); entries before 2026-09-25 are reconstructed from commit messages, not written live.
 
+## 2026-12-10
+
+* **Ingest**: Added Week 13 (`W13_HumanAIPartnership_StudyNote_v1.pdf`, `W13_HumanAIPartnership_Slides_v3.pdf`) and Week 14 (`W14_FinalPresentation_Readiness_v1.pdf`, `W14_FinalDay_OpeningClosing_v1.pdf`) as paired PDF + Markdown under `raw/data/{pdf,markdown}/course-weeks/w13/` and `w14/`. Converted with `pdftotext -enc UTF-8 -layout`, footers stripped, not hand-checked against the PDFs.
+* **Creation**: [[Week-13-Human-AI-Partnership]], [[Week-14-Final-Presentation]] (with a Sweetgreen readiness gap table) and the concept page [[Governance by Policy vs Design]]. Week 12 to 13 to 14 navigation links added.
+* **Ingest**: Synced the team Google Drive export. Added the Lab 4 deck (`week12/`), the Week 7 and Week 8 breakout docx (`week7/`, `week8/`) and the Oct 30 Lab 2 sandbox xlsx (`week9/`), each with a `team-source` transcription. Added one-line "Team version" cross-references to the Week 12, Week 7, [[SPAR-Sketch-Sweetgreen]] and [[Lab2-Automation-Sweetgreen]] notes.
+* **Skipped**: Lab 2 Final Materials (byte-identical to `raw/data/pdf/team-drive/lab2/`), the CoE xlsx, `Agentic AI Project.docx` (the Week 1 AWS drill), the Week 4 deck, Backbone note, Context brief, Lab 1 Pre-work, the TEST Lab 1 sandbox and an untitled duplicate of the Backbone note. Week 10 to 12 downloads matched the vault copies by hash.
+* **Update**: Checked the Dec 10 Make export of "Sweetgreen Lab 2 - D2 Availability Check" against Lab 2 v5 and Lab 3 v8. It matches v5 except for one email, so no new blueprint was saved. Added a "v6 (Dec 10 export)" section to [[Lab2-D2-Scenario-Diagram]].
+* **Lint**: Open date conflicts between sources: memo due Dec 14 (rubric, Week 12) vs Dec 16 (Week 13 and 14 files); Quiz 2 closes Dec 11 vs Dec 14; Q&A 5 vs 10 minutes. Confirm on Brightspace.
+
+## 2026-11-19
+
+* **Ingest**: Added Week 11 (`W11_AgenticRoadmap_Slides_v2.pdf`, `W11_AgenticRoadmap_StudyNote_v1.pdf`, and Romana Maione's guest talk renamed `W11_IndustryPartner_Maione_SelfEvolvingEnterprise.pdf`) and Week 12 (`W12_Lab4_Govern_Slides_v1.pdf`, `W12_Lab4_Govern_LabBrief_v1.pdf`) as paired PDF + Markdown under `raw/data/{pdf,markdown}/course-weeks/w11/` and `w12/`. Converted with `pdftotext -enc UTF-8 -layout`. A duplicate download of the W11 slides (same hash) was skipped. Diagrams are not carried by the text conversion. Not hand-checked against the PDFs.
+* **Creation**: `wiki/weeks/Week-11-Agentic-Roadmap.md` and `wiki/weeks/Week-12-Lab-4-Govern.md` (week summaries, plain-language workflow explanations, a first-pass Sweetgreen gate table for Lab 4).
+* **Deliverable**: `wiki/project/shared/Discussion-Forum-3-Post.md` drafted (336 words, from the Lab 3 agent and W10 breakouts). Revised `Discussion-Forum-1-Post.md`: lens changed from Frustration to Quality to match the Lab 1 tag, control-point register added as evidence.
+
+## 2026-11-06
+
+* **Ingest**: Added `W10_MultiAgent_LN_Slides_v1.pdf` and `W10_MultiAgent_StudyNote_v1.pdf` (Week 10, Multi-Agent Systems + Module 3 Checkpoint) as paired PDF + Markdown under `raw/data/{pdf,markdown}/course-weeks/w10/`. Converted with `pdftotext -layout`, study-note footers stripped. Four slides are diagram-only and have no text in the conversion. Not hand-checked against the PDF.
+* **Creation**: `wiki/weeks/Week-10-Multi-Agent-Systems-and-Checkpoint.md` (team models, failures between agents, Amazon CPS case, scaling, four safeguard families, checkpoint pairing). Week 9 summary now links forward; `index.md` has the Week 10 row.
+* **Deliverable**: [[W10-Breakouts-Sweetgreen]] in `wiki/project/week10/`: answers to every discussion prompt run against the Lab 3 v8 agent, the safeguard stack with gaps (per-customer refund limit, data retention), the 6-minute checkpoint talk, probe answers, and questions for the Inditex peer review. Lab 3 results in it are expected results, since v8 had not been run as of Oct 30.
+
 ## 2026-10-30
 
 * **Ingest**: Added `W09_Lab3_Agent_LN_Slides_v1.pdf` and `W09_Lab3_Agent_StudyNote_pre-Lab.pdf` (Week 9, Lab 3: build the agent, then govern it) as paired PDF + Markdown under `raw/data/{pdf,markdown}/course-weeks/w9/`. Converted with `pdftotext -layout` (`markitdown` not installed), page footers stripped. Not hand-checked against the PDF.
 * **Creation**: `wiki/weeks/Week-9-Lab-3-Governed-Agent.md` (breakout task, clock, presentation plan). Week 8 summary now links forward; `index.md` has the Week 9 row.
 * **Deliverable**: Drafted the Lab 3 redesign of the D2/D3 recovery workflow with the customer in the loop (four paths A to D, refund queue, customer reply handler) as [[Lab3-Governed-Recovery-Agent]], plus two generated Make blueprints in `wiki/project/week9/` (not imported or tested). Boundary loosened from the Week 8 sketch: customer messages and swaps are applied only after a matching customer reply, refunds are queued not executed, allergies stay human. Sheet changes were prepared as a Claude for Sheets prompt.
 * **Deliverable**: v7 of the Lab 3 workflow: Gemini picks the replacement from a sheet-built candidate list with a code guard, live stock re-check before a swap, a follow-up sweeper scenario (offer timeout, restock check) and an auto-approve refund cap. Three blueprints and the customer journey diagram in `wiki/project/week9/`. Not run yet.
-* **Deliverable**: [[Lab3-Team-Handoff]] (context, shared contract, six parallel workstreams, break table) and [[Lab3-Sheet-Setup-Prompts]] (both Claude for Sheets prompts saved in the vault). Replaced the earlier journey note with [[Lab3-Final-Flow]]. Deleted the untracked v6 blueprints, superseded by v7.
+* **Deliverable**: Merged the three v7 Make blueprints into one scenario, `wiki/project/week9/Lab3-Recovery-Agent.blueprint.v8.json` (control row for kill switch and refund cap, then three routes: new orders, customer replies, follow-ups). Deleted the three v7 files. Fixed nested braces in the refund `if()` expressions. New orders are de-duplicated through `CheckQueue!AB handled`. Not imported or run. Sheet prompts folded into one idempotent prompt in [[Lab3-Sheet-Setup-Prompts]].
+* **Deliverable**: [[Lab3-Sheet-Setup-Prompts]] (the Claude for Sheets prompt saved in the vault). A team handoff note and final flow diagrams were drafted, then deleted as too noisy.
 
 ## 2026-10-28
 

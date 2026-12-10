@@ -89,3 +89,7 @@ Two bugs found by testing: the original count formula looked for `REJECTED` but 
 - Duplicate prevention is still future work: every run re-reads `CheckQueue` and appends again.
 - `Case State` still holds older per-case rows with status `AI_ACTIVE`. Only the `GLOBAL` row is used.
 - Scenario is inactive. Do not switch on the 15-minute schedule before the test rows are dealt with.
+
+## v6 (Dec 10 export)
+
+A fresh export of the live scenario "Sweetgreen Lab 2 - D2 Availability Check" was downloaded on 2026-12-10. Compared module by module and field by field with `Lab2-D2-Availability-Check.blueprint.v5.json`, it is identical in substance. The only difference is the Google connection label, which carried a real NYU email in the export (redacted in v5). Same 12 modules, same filters, same Gemini prompt and model (`gemini-3.5-flash-lite`), same sheet tabs and ranges, same 3-reject / 24-hour kill switch. There is no refund cap and no webhook in this scenario; it runs on a schedule and polls `CheckQueue`. So the Oct 28 build is still what is live, and no v6 file was saved. Refund cap, reply handling and follow-ups only exist in the Lab 3 agent (`Lab3-Recovery-Agent.blueprint.v8.json`, see [[Lab3-Governed-Recovery-Agent]]).

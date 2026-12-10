@@ -35,6 +35,11 @@ Also raw — Markdown at `raw/data/markdown/course-weeks/`, each converted from 
 | Week 7 — From RPA to Intelligent Automation | [[W07_RPAtoIA_StudyNote_v1\|study note]] | [[W07_RPAtoIA_LN_Slides_v1\|lecture slides]] | [[Week-7-RPA-to-Intelligent-Automation]] |
 | Week 8 — AI Agent Architecture: SPAR | [[W08_SPAR_StudyNote_v1\|study note]] | [[W08_SPAR_LN_Slides\|lecture slides]] | [[Week-8-SPAR-Agent-Architecture]] |
 | Week 9 — Lab 3: Build the Agent, Then Govern It | [[W09_Lab3_Agent_StudyNote_pre-Lab\|study note]] | [[W09_Lab3_Agent_LN_Slides_v1\|lecture slides]] | [[Week-9-Lab-3-Governed-Agent]] |
+| Week 10 — Multi-Agent Systems + Module 3 Checkpoint | [[W10_MultiAgent_StudyNote_v1\|study note]] | [[W10_MultiAgent_LN_Slides_v1\|lecture slides]] | [[Week-10-Multi-Agent-Systems-and-Checkpoint]] |
+| Week 11 — Agentic AI Disruption + Strategic Roadmap | [[W11_AgenticRoadmap_StudyNote_v1\|study note]] | [[W11_AgenticRoadmap_Slides_v2\|lecture slides]], [[W11_IndustryPartner_Maione_SelfEvolvingEnterprise\|guest talk (Maione, Nasdaq)]] | [[Week-11-Agentic-Roadmap]] |
+| Week 12 — Lab 4: Govern What You Built | [[W12_Lab4_Govern_LabBrief_v1\|lab brief]] | [[W12_Lab4_Govern_Slides_v1\|lab slides]] | [[Week-12-Lab-4-Govern]] |
+| Week 13 — Executive Leadership + Human-AI Partnership | [[W13_HumanAIPartnership_StudyNote_v1\|study note]] | [[W13_HumanAIPartnership_Slides_v3\|lecture slides]] | [[Week-13-Human-AI-Partnership]] |
+| Week 14 — Final Presentation | [[W14_FinalPresentation_Readiness_v1\|readiness guide]] | [[W14_FinalDay_OpeningClosing_v1\|opening and closing slides]] | [[Week-14-Final-Presentation]] |
 
 ## Sweetgreen capstone deliverables
 
@@ -57,21 +62,27 @@ flowchart LR
 | Lab 1 process map, curveball, and data sandbox | Week 3 lab, sharpened Week 4 post-checkpoint | [[Lab1-Process-Map-Sweetgreen]] |
 | RPA-candidate scan (Board Memo §4) | Week 4 | [[RPA-Candidate-Scan-Sweetgreen]] |
 | Lab 2 automation build and tests (Board Memo §4) | Week 6 | [[Lab2-Automation-Sweetgreen]] |
+| Week 7 breakout: judgment step, value, human boundary (team Drive version) | Week 7 | [[Week7-Breakout-Judgment-Step-Sweetgreen]] |
 | Week 8 breakout: SPAR sketch for the D3 agent (Board Memo §5, slide S8) | Week 8 | [[SPAR-Sketch-Sweetgreen]] |
 | Week 8 full SPAR draft with Board Memo §5 seed | Week 8 | [[SPAR-Sketch-Sweetgreen-Full]] |
+| Week 8 breakout SPAR sketch, Drive copy with Decided block and Memo §5 text | Week 8 | [[Week8-Breakout-SPAR-Sketch-Sweetgreen]] |
 | Lab 2 D2 scenario with AI suggestion and kill switch (Make, v5 export) | Week 8 | [[Lab2-D2-Scenario-Diagram]], `wiki/project/week8/Lab2-D2-Availability-Check.blueprint.v5.json` |
 | Lab 3 governed recovery agent, customer in the loop (Make v6 blueprints, untested) | Week 9 | [[Lab3-Governed-Recovery-Agent]], `wiki/project/week9/` |
-| Lab 3 team handoff (workstreams, shared contract) and sheet setup prompts | Week 9 | [[Lab3-Team-Handoff]], [[Lab3-Sheet-Setup-Prompts]], [[Lab3-Final-Flow]] |
+| Lab 3 sheet setup prompt for Claude for Sheets | Week 9 | [[Lab3-Sheet-Setup-Prompts]] |
+| Lab 2 sandbox, Oct 30 state, with AI Suggestions, Staff Feedback and Case State sheets | Week 9 | [[Sweetgreen-Lab2-Sandbox-Oct30]], `wiki/project/week9/Sweetgreen-Lab2-Sandbox-Oct30.xlsx` |
+| Week 10 breakouts: multi-agent lens, safeguard stack, checkpoint talk and probe answers (Board Memo §5, slide S9) | Week 10 | [[W10-Breakouts-Sweetgreen]] |
+| Team deck for Lab 4 Govern (Nov 20): problem, agent authority, safeguards, 18-month roadmap, readiness gates (Board Memo §5-§6, slides S2-S11) | Week 12 | [[Lab4-Presentation-Sweetgreen]], `wiki/project/week12/Sweetgreen_Lab4_Presentation.pptx` |
 | Midterm quiz answers (Quiz 1, due Oct 14) | Midterm | [[Midterm-Quiz-Answers]] |
 | Order-to-payment process map (swimlane diagram) | Week 3 | [[Order-and-Payment-Process-Map]] |
 | Discussion Forum 1: post and replies (Brightspace, due Oct 3) | Module 1 | [[Discussion-Forum-1-Post]], [[Discussion-Forum-1-Replies]] |
 | Discussion Forum 2: post on the RPA safe-automation line (due Oct 28, replies Oct 31) | Module 2 | [[Discussion-Forum-2-Post]] |
+| Discussion Forum 3: post on the human-in-the-loop boundary, policy vs design (due Nov 19, replies Nov 23) | Module 3 | [[Discussion-Forum-3-Post]] |
 | Board presentation deck (living, filled in lab by lab) | Ongoing | `wiki/project/shared/Board-Presentation-Sweetgreen.pptx` |
 | Lab 1 presentation (standalone, to present in class) | Week 3 lab | `wiki/project/week3/Lab1-Presentation-Sweetgreen.pptx` |
 | Week 4 presentation (standalone, to send teammates) | Week 4 | `wiki/project/week4/Week4-Presentation-Sweetgreen.pptx` / `.pdf` |
 | Public research log | Ongoing | [[Sweetgreen-Public-Research]] |
 
-Team Drive transcriptions of the Lab 2 files (text only) are under `raw/data/markdown/team-drive/lab2/`. Raw material feeding these: [[Sweetgreen-Breakout-Provenance]] (in-class breakout history, `wiki/project/shared/`) and [[Sweetgreen-Lab1-Sandbox.xlsx|the Gemini-generated Lab 1 sandbox]] (`raw/data/datasets/`). The team's graded final annotated map (PDF) was read once, its content fully folded into [[Lab1-Process-Map-Sweetgreen]] (control register, friction chain, diagnosis), then removed — nothing in it wasn't already captured there.
+Team Drive Lab 2 files are under `raw/data/pdf/team-drive/lab2/` (originals) and `raw/data/markdown/team-drive/lab2/` (transcriptions). Raw material feeding these: [[Sweetgreen-Breakout-Provenance]] (in-class breakout history, `wiki/project/shared/`) and [[Sweetgreen-Lab1-Sandbox.xlsx|the Gemini-generated Lab 1 sandbox]] (`raw/data/datasets/`). The team's graded final annotated map (PDF) was read once, its content fully folded into [[Lab1-Process-Map-Sweetgreen]] (control register, friction chain, diagnosis), then removed — nothing in it wasn't already captured there.
 
 ## Concepts, entities, and comparisons
 

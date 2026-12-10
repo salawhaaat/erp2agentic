@@ -50,3 +50,5 @@ Name the **one** step on your own process that genuinely needs AI judgment and w
 1. What can't rules-based RPA handle, and why does the boundary matter strategically?
 2. How does intelligent automation change the value proposition from cost saving to insight?
 3. Using COiN, contrast a rules-based document checker with an ML system, and name the governance change.
+
+Team version: the team's Week 7 breakout (D3 as the one judgment step, human boundary) is transcribed in [[Week7-Breakout-Judgment-Step-Sweetgreen]].

@@ -62,3 +62,5 @@ Frozen historical sandbox, not a live kitchen feed. The 60-minute freshness limi
 ## Source material
 
 Raw transcriptions live in `raw/data/markdown/team-drive/lab2/`: [[Sweetgreen_Lab2_Postmortem]], [[Sweetgreen_Lab2_Live_Evidence]], [[Sweetgreen_CP_DP_Lab2_Group_Guide]], [[Sweetgreen_Lab2_Board_Slides]]. These came from the team's Google Drive folder as text only, so the original PDFs, `.pptx`, `.zip` and Make screenshot are not in the vault.
+
+Team version: a later Lab 2 sandbox with the Lab 3 AI Suggestions, Staff Feedback and Case State sheets is summarized in [[Sweetgreen-Lab2-Sandbox-Oct30]]. The Lab 2 PDFs, slides and Make run PNG are also in `raw/data/pdf/team-drive/lab2/` (identical to the Drive final materials).

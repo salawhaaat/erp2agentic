@@ -12,7 +12,7 @@ sources:
 ---
 # Lab 3 Governed Recovery Agent: Customer in the Loop
 
-Status 2026-10-30: three Make blueprints (v7, see the v7 section at the end), generated from the v5 export. The v6 drafts were deleted. The v7 scenario 1 imported into Make without errors; nothing has been run yet. The Google connection label is redacted. After import, pick the Google and Gemini connections again in each module.
+Status 2026-10-30: one Make blueprint (v8, see the v8 section at the end), generated from the v5 export. Earlier v6 and v7 drafts were deleted. Not imported or run yet. The Google connection label is redacted. After import, pick the Google and Gemini connections again in each module.
 
 ## Why change the design
 
@@ -93,7 +93,7 @@ Drift signal: customer decline rate in the last 24 h (`Case State!J2`) next to t
 
 ## Where to cut human input, and where a person stays
 
-Read against [[Lab3-Final-Flow]]. Proposals, not built.
+Proposals, not built.
 
 | Step today | Human today | Proposal | Person stays? |
 |---|---|---|---|
@@ -113,14 +113,14 @@ Read against [[Lab3-Final-Flow]]. Proposals, not built.
 
 **Rule for what stays human.** A person decides when the cost of a wrong call is health (allergens), money above the cap, a manipulated input, or a change to the rules themselves. Everything else is repeatable and goes to code plus Gemini.
 
-## v7 build (2026-10-30, built before the 20-minute presentation, not yet run)
+## v8 build (2026-10-30, built before the 20-minute presentation, not yet run)
 
-Three blueprints in `wiki/project/week9/`: `Lab3-D2-Recovery-Agent.blueprint.v7.json`, `Lab3-Customer-Reply-Handler.blueprint.v7.json`, `Lab3-Follow-up-Sweeper.blueprint.v7.json`. Supersede v6.
+One blueprint in `wiki/project/week9/`: `Lab3-Recovery-Agent.blueprint.v8.json`. It merges the three earlier drafts into a single Make scenario. A control row (kill switch state and refund cap from `Case State`) runs first, then a router sends the run down three routes, each with its own sheet search: route 1 new orders, route 2 customer replies, route 3 follow-ups. The journey is still three moments in time, now three routes of one scenario.
 
 - **Gemini picks the replacement, code verifies it.** The sheet builds `candidate_list` (same category, in stock, allergen NONE) from the `Menu` tab. Gemini may only pick from that list. Make then checks the pick text is inside the list. A pick outside it, or an empty one, goes to staff with a "guard caught the model" row.
 - **Live stock re-check before a swap.** `Customer Response!I` looks the item up in `Menu` at the moment the reply is processed. If it is gone, the reply goes to staff instead of confirming the swap.
-- **Follow-up sweeper.** A third scenario reads `Follow-up Queue`: an offer that timed out with no reply becomes a queued refund, a waiting customer whose restock time has come gets either `RESTOCK_CONFIRMED` (item is back) or a queued refund (still out).
+- **Follow-up route.** Route 3 reads `Follow-up Queue`: an offer that timed out with no reply becomes a queued refund, a waiting customer whose restock time has come gets either `RESTOCK_CONFIRMED` (item is back) or a queued refund (still out).
 - **Refund cap.** `Case State!I2` (15). At or under the cap the request is `AUTO_APPROVED` with `approved_by = RULE_CAP`. Above it, `PENDING_FINANCE`. The cap check is a Make expression, not the model. Test rows: L3_C1 ($12) auto-approves, L3_C2 ($28) goes to finance.
 - **Still human:** allergen flags, instruction-like text, contradictory or stale stock, refunds above the cap, the kill-switch restart, and rule changes.
 
-Unverified in Make: the `text:contain` filter, `if()` inside the status field, the `Menu`-based sheet formulas, and that scenario 3 should be set to run on demand for the demo (the blueprint carries no schedule).
+Unverified in Make: the `text:contain` filter, `if()` inside the status field, the `Menu`-based sheet formulas, and the schedule (the blueprint carries none, use Run once). New orders are de-duplicated with `CheckQueue!AB handled`.

@@ -11,7 +11,7 @@ sources:
 ---
 # Week 9: Lab 3, Build the Agent, Then Govern It
 
-Module 3, Friday Oct 30, 2026, 8:00 to 10:30 AM. Milestone 2 (Design). Reading: [[W09_Lab3_Agent_StudyNote_pre-Lab|study note]], [[W09_Lab3_Agent_LN_Slides_v1|lecture slides]]. Previous: [[Week-8-SPAR-Agent-Architecture]]. Next: Week 10, multi-agent systems and the Module 3 checkpoint.
+Module 3, Friday Oct 30, 2026, 8:00 to 10:30 AM. Milestone 2 (Design). Reading: [[W09_Lab3_Agent_StudyNote_pre-Lab|study note]], [[W09_Lab3_Agent_LN_Slides_v1|lecture slides]]. Previous: [[Week-8-SPAR-Agent-Architecture]]. Next: [[Week-10-Multi-Agent-Systems-and-Checkpoint]].
 
 ## The one-paragraph version
 
