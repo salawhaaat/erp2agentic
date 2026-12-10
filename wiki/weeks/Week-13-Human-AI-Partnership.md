@@ -36,15 +36,12 @@ The roadmap from Week 11 and the gates from Lab 4 say what the company builds an
 - **J-curve:** efficiency dips at first, then rebounds. Name the dip to the board.
 - Four leader capabilities: AI literacy, orchestrating a hybrid team, ethical oversight, change management.
 
-**Decision-control allocation** (Bornet Ch. 10, study note Figure 1). Strategic decisions: human decides, agent supports. Tactical: agent recommends, human approves before anything executes. Operational: agent runs within defined limits and escalates the unusual. Where a decision sits is a governance choice. This is the human-in-the-loop boundary from Lab 3.
+**[[Decision Tiers|Decision-control allocation]]** (Bornet Ch. 10, study note Figure 1). The strategic, tactical and operational tiers map onto the autonomy ladder. This is the human-in-the-loop boundary from Lab 3.
 
-**Workforce transition, three parts.**
-
-| Part | What happens | Where it lands for us |
-|---|---|---|
-| Roles that change | Rules-bound work moves to agents; people move to judgment, exceptions and review. Automating entry-level rungs without a new training path hollows out the expert pipeline. | The human-in-the-loop boundary from Lab 3 |
-| Roles created | Orchestrators, ethics officers, AI auditors, BigOps roles, automation officer | The [[Center of Excellence]], now governing scaled agents |
-| Reskilling | Continuous and hands-on, built on durable capabilities (Change-Ready, AI-Ready, Human-Ready). The adaptation paradox: skills get harder as learning time shrinks. | A standing cost funded across Stabilise and Automate |
+**[[Workforce Transition|Workforce transition]]** has three parts: roles that change, roles created, and reskilling. Where each lands for us:
+- Roles that change: the human-in-the-loop boundary from Lab 3.
+- Roles created: the [[Center of Excellence]], now governing scaled agents.
+- Reskilling: a standing cost funded across Stabilise and Automate.
 
 The board also chooses: harvest freed capacity as headcount cuts, or reinvest it in reskilling and new work. Only the second keeps the organisation learning.
 
@@ -52,7 +49,7 @@ The board also chooses: harvest freed capacity as headcount cuts, or reinvest it
 - *Control layer:* the Week 10 safeguard stack (transaction, ethics and compliance, safety, privacy) placed as Lab 4 gates, each control split into [[Governance by Policy vs Design|policy vs design]]. The design controls are the ones you cannot buy.
 - *Organisational layer* (Westerman Ch. 7): committees coordinate, a digital leader drives change, a shared digital unit does the work. For us that unit is the Center of Excellence, which answers "who owns the gate." Controls without an owner are not governance. Governance should not be static, and it is not a brake: guardrails sized to risk with a fast path for low-risk work let a company climb the autonomy ladder faster.
 
-**Liability and ethics.** The company answers for its agent. Two requirements follow: a human-in-the-loop boundary around decisions that create a commitment or liability, and explainability (the decision is challengeable and its reasoning inspectable). Ethical commitments (Iansiti and Lakhani Ch. 8): guard against amplification, bias (selection and labeling, counter with representative data and a ground-truth check), security, control, and inequality. Add the duty of an *information fiduciary* over the data and decisions agents touch, and prefer "democratised automation" over "so-so technology."
+**[[AI Liability|Liability]] and ethics.** The company answers for its agent. Two requirements follow: a human-in-the-loop boundary around decisions that create a commitment or liability, and explainability. Ethical commitments (Iansiti and Lakhani Ch. 8): guard against amplification, bias (selection and labeling, counter with representative data and a ground-truth check), security, control, and inequality. Add the duty of an [[Information Fiduciary|information fiduciary]] over the data and decisions agents touch, and prefer "democratised automation" over "so-so technology."
 
 ## Cases
 
@@ -70,7 +67,7 @@ The board also chooses: harvest freed capacity as headcount cuts, or reinvest it
 
 ## Deliverable and dates
 
-**Homework: draft Board Memo §7, Human-AI Partnership, which also feeds storyboard slide S12.** Three parts: workforce transition (roles that change, roles created, reskilling), governance model (safeguard stack as roadmap gates, policy vs design, Center of Excellence as owner), and ethical commitments (accountability and explainability, the five risks, fiduciary duty). Use the Lab 3 human-in-the-loop boundary and worst adversarial failure, and the Lab 4 gates. Fold the gates in; do not write a standalone governance brief or a new structure.
+**Homework: draft Board Memo §7, Human-AI Partnership, which also feeds storyboard slide S12** (see [[Board Memo and Storyboard]]). Three parts: workforce transition (roles that change, roles created, reskilling), governance model (safeguard stack as roadmap gates, policy vs design, Center of Excellence as owner), and ethical commitments (accountability and explainability, the five risks, fiduciary duty). Use the Lab 3 human-in-the-loop boundary and worst adversarial failure, and the Lab 4 gates. Fold the gates in; do not write a standalone governance brief or a new structure.
 
 | Date | Item |
 |---|---|
@@ -88,13 +85,13 @@ The board also chooses: harvest freed capacity as headcount cuts, or reinvest it
 
 Context: [[Sweetgreen]] Order-to-Cash, the D2 availability-check recovery agent built across Labs 2 to 4 ([[Lab3-Governed-Recovery-Agent]], [[Lab2-D2-Scenario-Diagram]], [[Week-12-Lab-4-Govern]]).
 
-- **Decision-control allocation.** Gemini wording offers and the customer choosing a swap is operational (code picks the path, agent runs within limits). Refunds are tactical: the agent only queues a `PENDING_FINANCE` row, finance approves. Allergen cases are strategic: human only, the model never clears them. This maps directly onto §7's three tiers.
+- **[[Decision Tiers|Decision-control allocation]].** The customer's swap is operational, refunds are tactical (the agent only queues a `PENDING_FINANCE` row), and allergen cases are strategic (human only). This maps directly onto §7's three tiers.
 - **Policy vs design.** Policy: Gemini temperature and settings, refund cap, platform limits. Design: allergen stop placed before the model, the in-stock pick check, the case lock, kill switch where only a human restarts, customer note never entering a prompt.
-- **Liability angle (Moffatt).** Our offer text is a statement the company makes. The offer-expiry rule (reply must match an unexpired offer actually made), the fixed fallback template and the no-guarantee wording on path C are the controls that keep us from an Air Canada situation. Cite this in §7 and the quiz.
+- **[[AI Liability|Liability angle]] (Moffatt).** Our offer text is a statement the company makes. The offer-expiry rule (reply must match an unexpired offer actually made), the fixed fallback template and the no-guarantee wording on path C are the controls that keep us from an Air Canada situation. Cite this in §7 and the quiz.
 - **Roles.** Shift lead moves from clearing every stockout to reviewing path D (judgment and exceptions). New roles for the CoE: an orchestrator who owns the boundary and an auditor who samples offers and refund rows. Name the junior-pipeline risk: store staff learn the craft on routine stockouts.
 - **Reskilling and J-curve.** Fund shift-lead and store training in Stabilise and Automate, and expect a dip (more staff reversals, slower first weeks) when the agent widens its share. Pair with the Lab 4 stopping signals.
 - **Owner of the gates.** Lab 4 named the ops manager and shift lead. §7 now says the CoE holds the gates, with those people as case and store owners.
-- **Ethics.** Bias and inequality are weak fits for D2. Sharpest for us: amplification (one bad swap rule repeated across stores), and the information-fiduciary duty over allergen and customer data.
+- **Ethics.** Bias and inequality are weak fits for D2. Sharpest for us: amplification (one bad swap rule repeated across stores), and the [[Information Fiduciary|information-fiduciary]] duty over allergen and customer data.
 
 ## Study questions
 
@@ -105,4 +102,4 @@ Context: [[Sweetgreen]] Order-to-Cash, the D2 availability-check recovery agent 
 
 ## Key terms
 
-Complementary teaming, Humics, calibrated trust and trust dial, J-curve, Leadership Duality Principle, decision-control allocation, adaptation paradox, [[Governance by Policy vs Design]], governance mechanisms, accountability and liability, explainability, information fiduciary, selection and labeling bias. Full glossary is in the [[W13_HumanAIPartnership_StudyNote_v1|study note]].
+Complementary teaming, Humics, calibrated trust and trust dial, J-curve, Leadership Duality Principle, [[Decision Tiers|decision-control allocation]], adaptation paradox, [[Workforce Transition]], [[Governance by Policy vs Design]], governance mechanisms, [[AI Liability|accountability and liability]], explainability, [[Information Fiduciary|information fiduciary]], selection and labeling bias. Full glossary is in the [[W13_HumanAIPartnership_StudyNote_v1|study note]].

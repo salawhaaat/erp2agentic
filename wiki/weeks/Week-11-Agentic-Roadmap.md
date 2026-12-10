@@ -17,7 +17,7 @@ Module 4 opens, Friday Nov 13, 2026, 8:00 to 10:30 AM, 2 MTC Room 802. Reading: 
 
 ## The one-paragraph version
 
-For ten weeks the course zoomed in, down to one agent. This week zooms out to the whole company. Two questions. First, is the AI making the current business run better, or turning it into a different business? Second, what step-by-step plan would a board actually pay for? The answer to the second is a three-phase roadmap: **Stabilise** (fix the data backbone), **Automate** (put bots and agents on it), **Orchestrate** (agents run whole processes together). Each phase has to be defended in cash, not cost savings. Homework is a first draft of that roadmap for Sweetgreen, which becomes Board Memo §6 and slides S10 to S11.
+For ten weeks the course zoomed in, down to one agent. This week zooms out to the whole company. Two questions. First, is the AI making the current business run better, or turning it into a different business? Second, what step-by-step plan would a board actually pay for? The answer to the second is a three-phase [[Agentic Roadmap|roadmap]]: **Stabilise**, **Automate**, **Orchestrate**. Each phase has to be defended in cash, not cost savings, and each transition is controlled by a [[Readiness Gate|readiness gate]] with a [[Stopping Rule|stopping rule]] (see Lab 4). Homework is a first draft of that roadmap for Sweetgreen, which becomes Board Memo §6 and slides S10 to S11.
 
 ## Session clock
 
@@ -64,7 +64,7 @@ Fewer than 1% of companies piloting autonomous agents deploy them at scale (Born
 
 ## Guest talk: Romana Maione (Nasdaq), Designing the Self-Evolving Enterprise
 
-Core message: go-live is day one. The companies that win aren't the ones with the smartest AI, they're the ones that learn faster than AI changes.
+Core message ([[Self-Evolving Enterprise]]): go-live is day one. The companies that win aren't the ones with the smartest AI, they're the ones that learn faster than AI changes.
 
 - **The operating model is the moat.** Anyone can license the same model next quarter. Processes, skills and data tuned together are hard to copy. The [[Leverage Gap]] from Week 1 is now a moving target: technology moves faster than the organisation can absorb it.
 - **Run [[SPAR Framework|SPAR]] on the company itself.** Sense (where do time, money and friction sit), Plan (which bets to scale or stop), Act (redesign work, retrain people), Reflect (measure value and adoption). Most companies skip Reflect twice, inside the agent and in the organisation around it.
@@ -84,5 +84,5 @@ Core message: go-live is day one. The companies that win aren't the ones with th
 ## Study questions
 
 1. Process optimisation vs business-model disruption: which is Sweetgreen's agent investment? Use Nokia to sharpen it.
-2. The three phases, and the organisational readiness needed to move between them. Why is it organisational?
+2. The three phases, and the [[Readiness Gate|organisational readiness]] needed to move between them. Why is it organisational?
 3. How does leadership shift from implementing technology to governing goals, and what does that demand of the board?

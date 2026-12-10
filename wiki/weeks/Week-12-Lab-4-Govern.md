@@ -15,7 +15,7 @@ Module 4, Friday Nov 20, 2026, 8:00 to 10:30 AM. Milestone 3, Implement: "How do
 
 ## The one-paragraph version
 
-We have four separate pieces: the Lab 1 diagnosis, the Lab 2 automation, the Lab 3 governed agent and the Week 11 roadmap draft. Today checks whether they make one argument or four exhibits stapled together. Then the controls already built (Lab 3 guardrails, kill switch, Week 10 safeguards) move onto the roadmap as **gates**: what must be true before Sweetgreen moves from Stabilise to Automate, and from Automate to Orchestrate. Nothing new gets built. Nothing is graded today, but it's the spine of the Dec 11 presentation and the Dec 14 memo.
+We have four separate pieces: the Lab 1 diagnosis, the Lab 2 automation, the Lab 3 governed agent and the Week 11 roadmap draft. Today checks whether they make one argument or four exhibits stapled together. Then the controls already built (Lab 3 guardrails, kill switch, Week 10 safeguards) move onto the roadmap as [[Readiness Gate|**gates**]]: one before Sweetgreen moves from Stabilise to Automate, and one before it moves from Automate to Orchestrate. Nothing new gets built. Nothing is graded today, but it's the spine of the Dec 11 presentation and the Dec 14 memo.
 
 ## What to bring
 
@@ -36,7 +36,7 @@ Lab 1 map and diagnosis ([[Lab1-Process-Map-Sweetgreen]]), Lab 2 automation and 
 2. **Finalize the roadmap** (Board Memo §6). For each of Stabilise, Automate, Orchestrate: one headline move, value in cash (conversion speed, working capital or revenue), one top risk.
 3. **Govern the climb.** A gate on each phase change, because each step gives the system more autonomy. Every gate names three things:
    - **Readiness criterion:** what has to be true to move up.
-   - **Stopping signal:** the measurable sign to hold or roll back.
+   - **[[Stopping Rule|Stopping signal]]:** the measurable sign to hold or roll back.
    - **Owner:** who makes the call.
 4. **Make it cohere.** Check the joints: does the diagnosis set up the automation, the automation the agent, and all three the roadmap? Fix the weakest seam, cut what doesn't earn a slide, and write the **through-line**: one sentence on what the company becomes and the cash it moves.
 
@@ -53,7 +53,7 @@ Proposal from our existing work, to check with the team in the lab.
 
 Team version: the team's Nov 20 deck ([[Lab4-Presentation-Sweetgreen]]) set different gates, with numbers. Stabilise to Automate needs 100 pilot decisions that reconcile to source records, stale/missing/conflicting data routed to review and an approved freshness limit (owners: integration and operations leads). Automate to Orchestrate needs a four-week pilot with verified consent, stock rechecks and one action per case; stop on any unsafe change, missing consent, repeated action or three staff rejections in 24 hours (owners: operations sponsor, shift lead, finance). The table above is the earlier first pass.
 
-Which parts are policy and which are design: the refund cap and model settings are configured values (policy); the allergen stop's position, the pick check and the case lock are our own rules (design).
+Which parts are [[Governance by Policy vs Design|policy and which are design]]: the refund cap and model settings are configured values (policy); the allergen stop's position, the pick check and the case lock are our own rules (design).
 
 ## Common pitfalls
 
@@ -65,11 +65,9 @@ Which parts are policy and which are design: the refund cap and model settings a
 
 ## New terms
 
-- **Readiness gate:** the control on a roadmap transition, the criteria that must be true before advancing.
-- **Stopping signal:** the measurable sign a phase isn't working, the trigger to hold or roll back.
+- [[Readiness Gate|Readiness gate]] and [[Stopping Rule|stopping signal]]: defined on their concept pages.
 - **Through-line:** the one sentence the whole case makes. Seed of the executive summary.
-- **Governance-by-policy:** a control the platform provides (filter, rate limit, built-in circuit breaker you configure).
-- **Governance-by-design:** a control your own framework provides (escalation rule, review step, a threshold your team owns).
+- [[Governance by Policy vs Design|Governance-by-policy and governance-by-design]]: defined on the concept page.
 
 ## What comes after
 

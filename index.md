@@ -88,11 +88,11 @@ Team Drive Lab 2 files are under `raw/data/pdf/team-drive/lab2/` (originals) and
 
 The vault's running glossary and cross-reference layer — kept current instead of re-defined inline every time something is used. All under `wiki/`; see "The vault as an LLM wiki" in [[ROBOT]] for how this layer is maintained.
 
-**Concepts** (`wiki/concepts/`): [[Center of Excellence]] · [[Control Point]] · [[Decision Point]] · [[Leverage Gap]] · [[Obliterate Then Automate]] · [[RPA Candidate Criteria]] · [[Four Lenses]] · [[Three Threads]] · [[Four Archetypes]]
+**Concepts** (`wiki/concepts/`): [[Center of Excellence]] · [[Control Point]] · [[Decision Point]] · [[Leverage Gap]] · [[Obliterate Then Automate]] · [[RPA Candidate Criteria]] · [[Four Lenses]] · [[Three Threads]] · [[Four Archetypes]] · [[SPAR Framework]] · [[Governance by Policy vs Design]] · [[Multi-Agent System]] · [[Multi-Agent Safeguards]] · [[Agentic Roadmap]] · [[Readiness Gate]] · [[Stopping Rule]] · [[Self-Evolving Enterprise]] · [[Decision Tiers]] · [[AI Liability]] · [[Information Fiduciary]] · [[Workforce Transition]] · [[Board Memo and Storyboard]]
 
-**Entities** (`wiki/entities/`): [[Sweetgreen]] · [[Thermo Fisher Scientific]] · [[Bailey Hydraulics]]
+**Entities** (`wiki/entities/`): [[Sweetgreen]] · [[Thermo Fisher Scientific]] · [[Bailey Hydraulics]] · [[Amazon]] · [[Nasdaq]]
 
-**Comparisons** (`wiki/comparisons/`): [[RPA vs Traditional Automation vs AI]]
+**Comparisons** (`wiki/comparisons/`): [[RPA vs Traditional Automation vs AI]] · [[Single Agent vs Multi-Agent]]
 
 ## Open-task checklist (from the announcements)
 

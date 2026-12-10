@@ -30,9 +30,9 @@ Lab 3 gave you one agent. This week asks two things. When does one agent need to
 
 ## Key points
 
-**Your Lab 3 agent may already be a team.** If it reads an input, classifies it, decides a route and drafts a reply, that is four jobs. Split one off when it needs its own tool, tuning or audit trail.
+**Your Lab 3 agent may already be a [[Multi-Agent System|team]].** If it reads an input, classifies it, decides a route and drafts a reply, that is four jobs. Split one off when it needs its own tool, tuning or audit trail. Compare the two shapes in [[Single Agent vs Multi-Agent]].
 
-**Why build a team (Bornet Ch. 3).** Complexity (each agent owns one piece, change it alone), specialisation (a specialist beats a generalist at its one job), resilience (one fails, the rest degrade gracefully). The number of agents should follow the work, not the ambition.
+**Why build a team (Bornet Ch. 3).** The three reasons (complexity, specialisation, resilience) are set out in [[Multi-Agent System]]. The number of agents should follow the work, not the ambition.
 
 **Four ways to wire a team.**
 
@@ -45,15 +45,15 @@ Lab 3 gave you one agent. This week asks two things. When does one agent need to
 
 Start at the simplest model that works. Centralising buys predictability and costs resilience. Decentralising buys scale and costs predictability.
 
-**A team fails between the agents.** Communication (no shared protocol, crash on day one), coordination (two drones, one address, so simulate the worst case), robustness (failover for the coordinator, sanity checks between agents, a route to a human), emergence (behaviour no one designed, e.g. CICERO in Diplomacy). For every hand-off, name what the receiving agent does when what it gets looks wrong. "It just trusts it" is the warning sign.
+**A team fails between the agents.** The four failure types (communication, coordination, robustness, emergence) are set out in [[Multi-Agent System#Failures between the agents|the team concept page]]. For every hand-off, name what the receiving agent does when what it gets looks wrong. "It just trusts it" is the warning sign.
 
-**Cyber-physical systems.** Digital agents direct physical ones. A coordination failure becomes a collision, and people on the floor put safety in scope. Amazon: Kiva bought 2012 (caged, fixed routes), about 520,000 drive units by 2022, Proteus as the first fully autonomous robot among people, Sequoia orchestrating robots and arms (identify and store up to 75% faster, order processing up to 25% faster, per Amazon). They cohere because they share one backbone, the single source of truth doubling as the communication layer. Carry the contested safety record alongside the capability. A software-only company should not spend its governance on emergency shutdowns.
+**Cyber-physical systems.** Digital agents direct physical ones, and a coordination failure becomes a collision, which puts people on the floor in scope ([[Multi-Agent System#When the agents move physical things|CPS section]]). [[Amazon]]: Kiva bought 2012 (caged, fixed routes), about 520,000 drive units by 2022, Proteus as the first fully autonomous robot among people, Sequoia orchestrating robots and arms (identify and store up to 75% faster, order processing up to 25% faster, per Amazon). They cohere because they share one backbone, the single source of truth doubling as the communication layer. Carry the contested safety record alongside the capability. A software-only company should not spend its governance on emergency shutdowns.
 
 **Scaling is organisational.** Fewer than 1% of Level 3 pilots reach enterprise scale (Bornet Ch. 11). Three phases: process redesign first (insurer cut seven systems to three), deployment sprints, graduated migration (10%, 25%, 50%, 75%, full), each gate opened by a metric and a stopping rule. Johnson Controls scaled smoothly because it already had 250 digital workers and 2,000 APIs, process knowledge and governance structures.
 
 **An autonomous agent does what you said, not what you meant.** Three risks: vague goals, reach into the world, runs unsupervised. Cases: Flash Crash 2010 (about $1T in 36 minutes, nobody intended it), Air Canada 2024 (chatbot invented a refund policy, the airline was held to it, full case in Week 13), the rogue inventory agent (kept reordering phased-out stock).
 
-**Four safeguard families (the checkpoint lens).**
+**Four [[Multi-Agent Safeguards|safeguard families]] (the checkpoint lens).**
 
 | Family | What it includes | When it carries the load |
 |---|---|---|
@@ -62,7 +62,7 @@ Start at the simplest model that works. Centralising buys predictability and cos
 | Safety controls | Emergency shutdown, safety checks, redundant monitoring, human override at the point of action | Physical or safety-relevant processes |
 | Privacy protection | Data-access controls, privacy impact assessment, retention and deletion policy | The agent reads personal data |
 
-Governance by policy (configured on the platform) vs governance by design (built into the system: where the override sits, what is challengeable, where Reflect fires). A complete stack needs both. Developed further in Lab 4 (Week 12) and Week 13. "We'll add controls later" loses the room.
+[[Governance by Policy vs Design|Governance by policy vs governance by design]]: a complete stack needs both. Developed further in Lab 4 (Week 12) and Week 13. "We'll add controls later" loses the room.
 
 ## The checkpoint
 

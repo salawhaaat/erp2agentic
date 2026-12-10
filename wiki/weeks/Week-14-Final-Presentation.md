@@ -19,7 +19,7 @@ Friday, December 11, 2026, 2 MetroTech Center, Room 802. Reading: [[W14_FinalPre
 
 ## The one-paragraph version
 
-You are not submitting a report. You are asking a board to fund a roadmap. Each team presents the Intelligent Enterprise Blueprint, then fields questions from an industry panel acting as that board. The deck and the Executive Board Memo are one argument told twice: the decision goes on the slide, the proof goes in the memo, the rest waits for Q&A. Reasoning under questioning is half the grade.
+You are not submitting a report. You are asking a board to fund a roadmap. Each team presents the Intelligent Enterprise Blueprint, then fields questions from an industry panel acting as that board. The deck and the Executive Board Memo are one argument told twice ([[Board Memo and Storyboard]]): the decision goes on the slide, the proof goes in the memo, the rest waits for Q&A. Reasoning under questioning is half the grade.
 
 ## What the day looks like
 
@@ -41,29 +41,15 @@ Presentation order is assigned on the day, so arrive on time. The panel is the f
 - About 13 slides at 60 to 90 seconds each. Most teams rehearse about 30% long, so cut before the day.
 - Every member presents, with a visible and vocal role.
 
-## Required sections (the 13-slide board order)
+## [[Board Memo and Storyboard|Required sections]]
 
-The template already gives the order. See the storyboard for what each slide argues and which memo section it backs.
-
-| Phase | Slides | Content |
-|---|---|---|
-| Frame | S1 to S2 | Title and thesis; executive summary and the ask (written last) |
-| Diagnose | S3 to S7 | Context and backbone, strategic problem, backbone diagnosis, automation opportunity, automation journey |
-| Design | S8 to S9 | Agent design (SPAR), agent governance |
-| Implement | S10 to S13 | Three-phase roadmap, value/cost/risk, Human-AI partnership, the ask |
+The template already gives the 13-slide board order (S1 to S13, in four phases). What each slide argues, the memo section it backs, and the memo's seven sections are on [[Board Memo and Storyboard]].
 
 Note: the Board-Presentation-Sweetgreen.pptx we hold uses a 14-slide template (one extra "how to use" slide up front), so its slide numbers run one higher than the S-numbers above.
 
 ## Grading criteria
 
-Final Presentation is 20% of the course grade, graded as a team. The final-day slides give these weights.
-
-| Criterion | Weight | What earns it |
-|---|---|---|
-| Strategic argument and reasoning under questioning | 50% | A coherent, value-led case, defended in Q&A. Explain why, not just what. Concede fairly when pushed. |
-| Solution design and governance | 25% | End-to-end design tied to outcomes, with governance by design and a cash argument. See [[Control Point]] and [[Decision Point]]. |
-| Board deck and professionalism | 15% | Clean, board-appropriate slides, disciplined timing. |
-| Team delivery | 10% | All members contribute, clean handoffs, one story. |
+Final Presentation is 20% of the course grade, graded as a team. The weights (50, 25, 15 and 10 percent) and what earns each criterion are on [[Board Memo and Storyboard]].
 
 The readiness guide names the same three judged areas: problem framing, agent design and governance, and the investment roadmap (value, cost, risk). Grading is platform-neutral. The default no-code stack earns full marks.
 
